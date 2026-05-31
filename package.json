@@ -1,0 +1,15 @@
+{
+  "name": "purescript-tonejs-midi",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@tonejs/midi": "^2.0.28"
+  }
+}

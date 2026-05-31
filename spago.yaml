@@ -1,0 +1,9 @@
+package:
+  name: tonejs-midi
+  dependencies:
+    - arraybuffer-types
+    - prelude
+workspace:
+  packageSet:
+    registry: 77.4.0
+  extraPackages: {}
